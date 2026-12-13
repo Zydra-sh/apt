@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://zydra-sh.github.io/apt
+Suites: stable
+Components: main
+Signed-By: /etc/apt/keyrings/zydra-archive-keyring.pgp
