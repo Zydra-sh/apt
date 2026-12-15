@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Tue, 15 Dec 2026 01:41:31 +0000
+Description: zydra: Multiplexer locally. Desktop at ssh zydra.sh.
+Label: Zydra
+Origin: Zydra
+Suite: stable
+MD5Sum:
+ 795a15c78a3eeea60c87cf93c553156f              889 main/binary-amd64/Packages
+ 895849b98b6ef485dd0e21191fbf5150              593 main/binary-amd64/Packages.gz
+ 0026f7a260fdcf09cbbe8787ec1b8dd1              889 main/binary-arm64/Packages
+ ed79180075e88f906f0919158d7c34ee              592 main/binary-arm64/Packages.gz
+SHA1:
+ 93ace6c4806bad453f461aba9ca8a2239e7999ae              889 main/binary-amd64/Packages
+ 54e8fd6b48fda097d822ac602e80551736c147c2              593 main/binary-amd64/Packages.gz
+ 4ec78f9b00871f66cda127d6f124b583c29cffe0              889 main/binary-arm64/Packages
+ a50c25e0e3171ca30dd3624b42091ddd262947d3              592 main/binary-arm64/Packages.gz
+SHA256:
+ 81fcb352899367f8f7dfa3e695b1a9ca75c11f52484fe426b7d54609ee4a7240              889 main/binary-amd64/Packages
+ 06e49f292ada1f63796e9a5169e83dd254f96cc3e8c461edba86014ef258d49e              593 main/binary-amd64/Packages.gz
+ b2899dd529928556f3c01db5ace77d8ae303b6efc8c9f79733a668d0e1547f8a              889 main/binary-arm64/Packages
+ 99b2abdd48ef65443b3e5075ac3031ac6d36af190ff04eaf584d9cb24cd53761              592 main/binary-arm64/Packages.gz
+SHA512:
+ f8d58c68d995d6be3ef3f43ccf00098cf11d0972055774af7cf33c7d7a72c87ab9a645d401c7ee5ed9dea0fa2bd3b84606ee96b7e0f9af228408acd431fea592              889 main/binary-amd64/Packages
+ f3f878e47f8e0fe1f8a0045cc214a1172b54e72cbeac8859e1dbd23ea3c63e330dbd0ada5d06f660b3a9775ca419e029d30d9d3c14866743c8a85a1779e44aab              593 main/binary-amd64/Packages.gz
+ 64223ae21fb682752cdefae5288bfb6febdac6003712ac2b25dd9ed09eab3391685bb52dfa9524b79f7c52db6e9a8659ee27bd81b5432791293561772ffba8ba              889 main/binary-arm64/Packages
+ 2040fce528cdd598aa3b4bcee578add6da95cc706775e2f00a4d794bac1081afc70c80238904ea3bd63dc107edcdfe8b8014e65c318f23e78623f341aad6a5f4              592 main/binary-arm64/Packages.gz

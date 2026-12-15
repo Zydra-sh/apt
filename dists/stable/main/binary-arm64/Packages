@@ -1,0 +1,21 @@
+Package: zydra
+Architecture: arm64
+Version: 0.1.0-1
+Priority: optional
+Section: net
+Maintainer: Zydra <hello@zydra.sh>
+Installed-Size: 17330
+Filename: pool/main/z/zydra/zydra_0.1.0-1_arm64.deb
+Size: 10721022
+MD5sum: fd39fd4da942d9a642b7bb30516e8393
+SHA1: 90966f5d6f835fbb0b5a4a911ac76d8ec7131251
+SHA256: 7e453763abe44d89cda56a7c52a53980b9cfd7569d6c8a1d8982d65c330dce2f
+SHA512: 6d09032f4b28e17887aa7d80b47db7fecf06eb30b4a8252a8c0519d67ac4ba69e768faeeb7c9124acaad449ad9caaa2fcfc9384f4b4fd9709d52a6e4445cef82
+Homepage: https://zydra.sh
+Description: Multiplexer locally. Desktop at ssh zydra.sh.
+ zydra with no arguments opens a desktop in the terminal you already have
+ open: shells and TUIs as windows, on your machine, with no account.
+ zydra cloud opens your Zydra cloud desktop, the one ssh zydra.sh opens,
+ and draws it locally, so hover, menus and typing answer without a round
+ trip.
+
